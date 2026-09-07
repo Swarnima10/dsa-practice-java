@@ -40,7 +40,7 @@ public class FlattenLinkedList {
 			return result;
 		}
 	}
-	//TC:O(N * K)
-	//SC:O(N)//recursion
+	//TC:O(N * K)[N: Number of linked lists, k:Total number of nodes] where K = NXM
+	//SC:O(K)//recursion [K= NXM]
 
 }

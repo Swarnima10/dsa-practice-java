@@ -24,6 +24,7 @@ public class MaxEvents {
 					attend_events++;
 					break;
 
+					
 				}
 			}
 		}

@@ -4,6 +4,7 @@ import java.util.Map;
 public class LongestSubArraySumEqualsK {
 	public static int longestSubArray(int[] nums, int k) {
 		Map<Integer, Integer> sumSeenMap = new HashMap<>();
+		sumSeenMap.put(0, -1);
 		int prefixSum = 0;
 		int res = 0;
 		for (int i = 0; i < nums.length; i++) {

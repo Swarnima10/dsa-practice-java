@@ -25,5 +25,5 @@ public class CoinChange {
 	}
 	
 	//TC: O(amount × n) [n->no. of coins]
-	//SC: O(amount)
+	//SC: O(amount)x
 }

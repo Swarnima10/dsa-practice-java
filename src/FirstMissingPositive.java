@@ -25,8 +25,7 @@ public class FirstMissingPositive {
 			if (nums[i] > 0) {
 				return i + 1;
 			}
-		}
-		return nums.length + 1;
+		}		return nums.length + 1;
 
 	}
 

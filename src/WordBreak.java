@@ -32,7 +32,7 @@ public class WordBreak {
 		boolean result = wordBreak(word, wordDict);
 		System.out.print(result);
 		
-		// TC:O(n × maxLen²)
+		// TC:qwO(n × maxLen²)
 		//Space Complexity: O(n)
 
 	}

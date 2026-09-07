@@ -1,7 +1,7 @@
 import java.util.*;
 
 public class ThreeSum {
-    public static List<List<Integer>> threeSum(int[] arr) {
+    public static List<List<Integer>> threeSum(int[] arr, int target) {
         List<List<Integer>> result = new ArrayList<>();
         
         if (arr == null || arr.length < 3) return result;
@@ -19,7 +19,7 @@ public class ThreeSum {
             while (left < right) {
                 int sum = arr[i] + arr[left] + arr[right];
 
-                if (sum == 0) {
+                if (sum == target) {
                     result.add(Arrays.asList(arr[i], arr[left], arr[right]));
 
                     // Skip duplicates for left
@@ -31,7 +31,7 @@ public class ThreeSum {
                     left++;
                     right--;
 
-                } else if (sum < 0) {
+                } else if (sum < target) {
                     left++;
                 } else {
                     right--;
@@ -44,7 +44,7 @@ public class ThreeSum {
 
     public static void main(String[] args) {
         int[] arr = {-1, 0, 1, 2, -1, -4};
-        System.out.println(threeSum(arr));
+        System.out.println(threeSum(arr, 1));
     }
 }//TC:O(n^2)
 //SC:O(1)

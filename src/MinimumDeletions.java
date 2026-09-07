@@ -1,8 +1,6 @@
 import java.util.HashSet;
 import java.util.Set;
 
-
-
 //Minimum deletions to make character frequency unique
 public class MinimumDeletions {
 	public static int minDeletion(String s) {
